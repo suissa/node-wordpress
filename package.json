@@ -15,7 +15,7 @@
     "xmlrpc": "1.0.1"
   },
   "devDependencies": {
-    "grunt": "0.3.x"
+    "grunt": "1.6.x"
   },
   "main": "lib/wordpress.js"
 }
